@@ -10,7 +10,7 @@ Es información relativa a contratos que el Ayuntamiento, Organismos autónomos 
 
 * no incluye contratos menores
 
-* aunque el fichero sea mensual las fechas de la formalización puede ser de dos meses antes porque el plazo reglamentario para registrar es ese.
+* aunque el fichero sea mensual las fechas de la formalización de contratos pueden ser de dos meses antes porque el plazo reglamentario para registrar es ese.
 
 ## Ficha
 
@@ -26,8 +26,9 @@ Es información relativa a contratos que el Ayuntamiento, Organismos autónomos 
 ## Evaluación
 
 * 2 estrellas de 5 según open linked data.
-* no tiene diccionario de datos ni usa los propios estándares de la administración como [CODICE] (https://contrataciondelestado.es/wps/portal/CODICEInfo) por lo que no habilita para cruces de información.
+* no tiene diccionario de datos ni hace referencia a los propios estándares de la administración como [CODICE] (https://contrataciondelestado.es/wps/portal/CODICEInfo) por lo que no habilita para cruces de información.
 * no identifica el bien contratado de un modo unívoco por lo que no permite relacionar con Patrimonio.
+* no identifica el tipo de bien contratado por lo que no podemos conocer el objeto de la contratación [Clasificación CPV] (http://www.minhap.gob.es/Documentacion/Publico/D.G.%20PATRIMONIO/Junta%20Consultiva/Reglamento%20CPV/cpv%20principal.pdf)
 * no identifica contra que partida presupuestaria se ejecuta por lo que no permite relacionar con Presupuestos.
 * no se puede emplear para un análisis coherente a una fecha determinada por existir un plazo de dos meses para registrar los contratos. Ejemplo: ¿Importe total adjudicado en el mes de agosto? no se puede responder, se podría responder Importe total de los contratos registrados en el mes de agosto pero esto ni siquiera da una idea de la actividad contractual sino de la actividad registral.
 
