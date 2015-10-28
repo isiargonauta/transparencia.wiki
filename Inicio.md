@@ -1,6 +1,6 @@
 ## Contratación pública
 
-[[Evaluación de los datos a explotar ofrecidos en #OpenMad|evaluacion-datos-openmad]]
+[[Evaluación de los datos de contratos Ayto. Madrid ofrecidos en #OpenMad|Evaluacion de datos de contratos Ayto. Madrid (entregados a participantes en hackaton openmad)]]
 
 [[Estándares para interoperabilidad|estandares-interoperabilidad]]
 
