@@ -33,10 +33,10 @@ Es información relativa a contratos que el Ayuntamiento, Organismos autónomos 
 
 Actualmente nada, si se empieza a publicar según las recomendaciones se podría conseguir analizar:
 
-Diligencia en contabilización de contratos menores.
-Empresas más contratadas por órganos, períodos, importes, distritos.
-Intensidad de contratación (euro/mes) por órganos, importes, distritos.
-Auditoría de fraude de ley (fragmentaciones de contratos).
+* Diligencia en contabilización de contratos menores.
+* Empresas más contratadas por órganos, períodos, importes, distritos, eventos (nombramientos).
+* Intensidad de contratación (euro/mes) por órganos, importes, distritos, eventos (nombramientos).
+* Auditoría de fraude de ley (fragmentaciones de contratos). Habría que inventarse un algoritmo hablando con auditores de las Juntas Consultivas de Contratación.
 
 
 ## Recomendaciones
