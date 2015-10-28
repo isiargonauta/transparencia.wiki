@@ -34,7 +34,7 @@ Es información relativa a contratos que el Ayuntamiento, Organismos autónomos 
 
 ## ¿Que se puede obtener del fichero?
 
-### Diligencia de los distintos órganos en el cumplimiento de la actividad de registro de contratos.
+Fundamentalmente la diligencia de los distintos órganos en el cumplimiento de la actividad de registro de contratos.
 * ¿qué órganos cumplen la ley?
 * ¿quienes lo realizan con mayor diligencia? (menos tiempo transcurrido desde la formalización al registro)
 * ¿ha habido cambios en esta diligencia con cambios de gobierno o nombramientos?
